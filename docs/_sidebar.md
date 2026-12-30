@@ -1,4 +1,6 @@
 - [Overview](/)
+- **Migration**
+  - [From Raumfeld](/migration/raumfeld.md)
 - **API**
   - [Getting started](/api/)
   - [Zones and playback](/api/zones.md)

@@ -2,6 +2,10 @@
 
 Galdrun is a synchronized multiroom audio system. A **server** knows your music and runs the queues, a **core** streams them in sync, and a **client** in every room plays them.
 
+## Coming from Raumfeld?
+
+[From Raumfeld to Galdrun](/migration/raumfeld.md) shows step by step how to move your music, playlists and devices.
+
 ## API
 
 Everything the web interface and the mobile app do goes through one HTTP API, and you can use it too: for home automation, a wall tablet, a script or your own app.

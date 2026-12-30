@@ -87,8 +87,11 @@ Your own stations, by stream address.
 | Request | What it does |
 | --- | --- |
 | `GET /history` | What was played, newest first; takes `zone`, `user`, `only`, `offset`, `limit` |
+| `POST /history` | Add another system's last played `items`, newest first, below the oldest play here; those already in the history are skipped. Each is exactly one of `track`, `album`, `station`, `playlist` (its id) or `node`. Answers how many were `added` |
 | `DELETE /history/{play}` | Remove one play |
 | `DELETE /history` | Remove the plays selected by `zone` and `user`; `?user=*` for everyone's |
+
+Each play has its `item`, whose `kind` is `track` or `station`; an imported one may also be an `album`, a `playlist` or a `node` (a folder). An imported play has no zone, and the time `1970-01-01T00:00:00+00:00`, as it is not known.
 
 ## Audiobook positions
 
