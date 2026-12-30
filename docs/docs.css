@@ -1,0 +1,9 @@
+/* The homepage's colours (../style.css) on docsify's core theme. */
+:root { --color-bg:#f5f1e9; --color-text:#152B3A; --theme-color:#1d706d; --content-max-width:60rem; }
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme:dark; --color-bg:#0B1420; --color-text:#EAF4F7; --theme-color:#3fb3ae; }
+  .app-name img { filter:invert(1) hue-rotate(180deg); }
+}
+.app-name img { max-width:11rem; }
+.markdown-section table { display:block; overflow-x:auto; }
+.markdown-section td:first-child code { white-space:nowrap; }

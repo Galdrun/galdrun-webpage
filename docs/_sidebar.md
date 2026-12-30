@@ -1,0 +1,10 @@
+- [Overview](/)
+- **API**
+  - [Getting started](/api/)
+  - [Zones and playback](/api/zones.md)
+  - [Rooms and devices](/api/rooms.md)
+  - [Music and library](/api/music.md)
+  - [Collections and listeners](/api/collections.md)
+  - [AI and MCP](/api/ai.md)
+  - [Server and backup](/api/server.md)
+  - [Live events](/api/events.md)
