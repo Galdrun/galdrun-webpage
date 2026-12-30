@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galdrun – Multiroom Audio</title>
+<meta name="description" content="Galdrun is a synchronized multiroom audio system. Turn Raspberry Pis, PCs and ESP32 boards into rooms.">
+<link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero" id="home">
+  <img class="logo" src="logo.svg" alt="Galdrun">
+  <h1>Multiroom audio for any device</h1>
+  <p>Galdrun plays one stream in sample-accurate sync across every room. Flash an image onto a Raspberry Pi, run the client on a PC or ESP32, and control it all from the web GUI. Your music, your network, no cloud required.</p>
+  <p class="note" role="note"><strong>Trusted home networks only.</strong> Galdrun is built for a private LAN where you trust every device. Never expose the server or clients to the Internet: the clients' control ports need no login, and updates are not signed.</p>
+</header>
+
+<nav class="menu">
+  <a href="#server">SERVER</a>
+  <a href="#client">CLIENT</a>
+  <a href="#app">APP</a>
+  <a href="https://github.com/Galdrun/galdrun-audio" target="_blank" rel="noopener">GITHUB</a>
+</nav>
+
+<main>
+  <section id="server" data-downloads="server">
+    <h2>Server <span class="version"></span></h2>
+    <div class="filters"></div>
+    <div class="grid"><p>Loading…</p></div>
+  </section>
+
+  <section id="client" data-downloads="client">
+    <h2>Client <span class="version"></span></h2>
+    <div class="filters"></div>
+    <div class="grid"><p>Loading…</p></div>
+  </section>
+
+  <section id="app" data-downloads="app">
+    <h2>Mobile app <span class="version"></span></h2>
+    <div class="filters"></div>
+    <div class="grid"><p>Loading…</p></div>
+  </section>
+</main>
+
+<footer>
+  <a href="https://github.com/Galdrun/galdrun-audio" target="_blank" rel="noopener">GitHub</a> ·
+  <a href="https://github.com/Galdrun/galdrun-audio/blob/main/TRADEMARK.md" target="_blank" rel="noopener">Trademark</a>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

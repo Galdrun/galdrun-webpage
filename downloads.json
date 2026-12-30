@@ -1,0 +1,192 @@
+{
+  "version": "v0.1.0",
+  "baseUrl": "https://github.com/Galdrun/galdrun-audio/releases/download/{version}/{file}",
+  "server": [
+    {
+      "title": "Raspberry Pi",
+      "img": "pi.svg",
+      "items": [
+        {
+          "name": "Raspberry Pi 3",
+          "desc": "SD card image · Pi 3 B, B+",
+          "file": "galdrun-server-{version}-rpi3.zip",
+          "img": "rpi3.jpg"
+        },
+        {
+          "name": "Raspberry Pi 4",
+          "desc": "SD card image · Pi 4 Model B",
+          "file": "galdrun-server-{version}-rpi4.zip",
+          "img": "rpi4.jpg"
+        },
+        {
+          "name": "Raspberry Pi 5",
+          "desc": "SD card image · Pi 5 Model B",
+          "file": "galdrun-server-{version}-rpi5.zip",
+          "img": "rpi5.jpg"
+        }
+      ]
+    },
+    {
+      "title": "PC",
+      "img": "server.svg",
+      "items": [
+        {
+          "name": "Windows x64",
+          "desc": "Windows 10/11",
+          "file": "galdrun-server-bundle-{version}-windows-x64.zip"
+        },
+        {
+          "name": "Linux x64",
+          "desc": "PC, 64-bit",
+          "file": "galdrun-server-bundle-{version}-linux-x64.tar.gz"
+        }
+      ]
+    },
+    {
+      "title": "Linux ARM",
+      "img": "arm.svg",
+      "items": [
+        {
+          "name": "Linux ARMv7",
+          "desc": "32-bit ARM, Raspberry Pi 3 or newer",
+          "file": "galdrun-server-bundle-{version}-linux-armv7.tar.gz"
+        },
+        {
+          "name": "Linux ARMv8",
+          "desc": "64-bit ARM, Raspberry Pi 3 or newer",
+          "file": "galdrun-server-bundle-{version}-linux-armv8.tar.gz"
+        }
+      ]
+    }
+  ],
+  "client": [
+    {
+      "title": "Raspberry Pi",
+      "items": [
+        {
+          "name": "Raspberry Pi 1 / Zero / Zero W",
+          "desc": "Pi 1 A, B, A+, B+; Zero, Zero W, Zero WH · ARMv6",
+          "file": "galdrun-client-{version}-rpi1.zip",
+          "img": "rpi1.jpg"
+        },
+        {
+          "name": "Raspberry Pi 2 / 3 / Zero 2 W",
+          "desc": "Pi 2 B; Pi 3 B, B+, A+; Zero 2 W · ARMv7",
+          "file": "galdrun-client-{version}-rpi3.zip",
+          "img": "rpi3.jpg"
+        },
+        {
+          "name": "Raspberry Pi 4",
+          "desc": "Pi 4 Model B, all RAM variants · 64-bit",
+          "file": "galdrun-client-{version}-rpi4.zip",
+          "img": "rpi4.jpg"
+        },
+        {
+          "name": "Raspberry Pi 5",
+          "desc": "Pi 5 Model B, all RAM variants · 64-bit",
+          "file": "galdrun-client-{version}-rpi5.zip",
+          "img": "rpi5.jpg"
+        }
+      ],
+      "img": "pi.svg"
+    },
+    {
+      "title": "PC",
+      "img": "pc.svg",
+      "items": [
+        {
+          "name": "Windows x64",
+          "desc": "Windows 10/11",
+          "file": "galdrun-client-{version}-windows-x64.zip"
+        },
+        {
+          "name": "Linux x64",
+          "desc": "PC, 64-bit",
+          "file": "galdrun-client-{version}-linux-x64.tar.gz"
+        },
+        {
+          "name": "Linux x86",
+          "desc": "PC, 32-bit",
+          "file": "galdrun-client-{version}-linux-x86.tar.gz"
+        }
+      ]
+    },
+    {
+      "title": "Linux ARM",
+      "img": "arm.svg",
+      "items": [
+        {
+          "name": "Linux ARMv6",
+          "desc": "32-bit ARM, older CPUs",
+          "file": "galdrun-client-{version}-linux-armv6.tar.gz"
+        },
+        {
+          "name": "Linux ARMv7",
+          "desc": "32-bit ARM",
+          "file": "galdrun-client-{version}-linux-armv7.tar.gz"
+        },
+        {
+          "name": "Linux ARMv8",
+          "desc": "64-bit ARM",
+          "file": "galdrun-client-{version}-linux-armv8.tar.gz"
+        }
+      ]
+    },
+    {
+      "title": "ESP32",
+      "img": "esp32-a1s.jpg",
+      "items": [
+        {
+          "name": "ESP32 A1S",
+          "desc": "Firmware",
+          "file": "galdrun-client-{version}-esp32-a1s.zip"
+        },
+        {
+          "name": "ESP32-S31 Function CoreBoard",
+          "desc": "Firmware · Bluetooth",
+          "file": "galdrun-client-{version}-esp32-s31-coreboard.zip",
+          "img": "esp32-s31-coreboard.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Raumfeld",
+      "img": "connector2.webp",
+      "items": [
+        {
+          "name": "Raumfeld Connector 1",
+          "desc": "Firmware package · needs an old USB 2.0 stick, 4 GB or less",
+          "file": "galdrun-client-{version}-connector1.zip",
+          "img": "connector1.webp",
+          "flat": true
+        },
+        {
+          "name": "Raumfeld Connector 2",
+          "desc": "Firmware package",
+          "file": "galdrun-client-{version}-connector2.zip",
+          "flat": true
+        },
+        {
+          "name": "Teufel Streamer (also Connector 3)",
+          "desc": "Firmware package",
+          "file": "galdrun-client-{version}-connector3.zip",
+          "img": "teufel-streamer.jpg",
+          "flat": true
+        }
+      ]
+    }
+  ],
+  "app": [
+    {
+      "title": "Android",
+      "img": "phone.svg",
+      "items": [
+        {
+          "name": "Android",
+          "desc": "Controller app · Android 6.0 or newer",
+          "file": "galdrun-app-{version}-android.apk"
+        }
+      ]
+    }
+  ]
+}
