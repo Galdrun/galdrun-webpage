@@ -1,6 +1,6 @@
 # From Raumfeld to Galdrun
 
-This guide moves a Teufel Raumfeld system to Galdrun: your music, your playlists and favourites, and the devices themselves.
+This guide moves a Teufel Raumfeld system to Galdrun: your music, your playlists and favourites, what you last played, and the devices themselves.
 
 > **The order matters.** Copy your playlists **before** you install Galdrun on a Raumfeld device. In a Raumfeld system, one device runs the system for all others. Once that device runs Galdrun, the Raumfeld system and its playlists can no longer be reached.
 
@@ -9,7 +9,7 @@ The steps at a glance:
 1. [Check what can move](#_1-check-what-can-move)
 2. [Set up the Galdrun server](#_2-set-up-the-galdrun-server)
 3. [Add your music](#_3-add-your-music)
-4. [Copy playlists and favourites](#_4-copy-playlists-and-favourites)
+4. [Copy from Raumfeld](#_4-copy-from-raumfeld)
 5. [Install Galdrun on the devices](#_5-install-galdrun-on-the-devices)
 6. [Connect the rooms](#_6-connect-the-rooms)
 
@@ -25,7 +25,7 @@ Raumfeld keeps working through step 4, so you can try Galdrun first and decide t
 | Music on a NAS or PC | Stays where it is; Galdrun reads the same folders |
 | Playlists | Copied by the migration app |
 | Favourite songs and TuneIn stations | Copied by the migration app |
-| Last played | Copied by the migration app, all or as many as you choose |
+| Last played | Copied by the migration app: songs, albums, radio stations, playlists and folders. Raumfeld keeps the last 200 |
 | Favourite playlists | Copied as playlists; a playlist cannot be a favourite in Galdrun |
 | Room names, zones and other settings | Set up again in Galdrun |
 
@@ -49,17 +49,20 @@ In the web interface, open **Music library** and add the folder that Raumfeld us
 - If you use Tidal or Qobuz, sign in under **Online services**.
 - **Wait until the scan is finished** before you go on. Songs that Galdrun does not know yet cannot be copied into playlists.
 
-## 4. Copy playlists and favourites
+## 4. Copy from Raumfeld
 
-The migration app runs on a Windows or Linux PC in the same network. Nothing has to be installed, and Raumfeld is only read, never changed.
+The migration app copies your playlists, your favourites and what you last played. It runs on a Windows or Linux PC in the same network. Nothing has to be installed, and Raumfeld is only read, never changed.
 
 1. Download `galdrun-migration` for your PC from the [releases page](https://github.com/Galdrun/galdrun-audio/releases) and unpack it. If the newest release does not have it yet, wait for the next one before you replace any device.
 2. Start `galdrun-migration.exe`. On Linux: `chmod +x galdrun-migration`, then `./galdrun-migration`.
-3. The app looks for both systems and searches every song in Galdrun.
+3. The app looks for both systems and searches everything in Galdrun. With many playlists and Tidal songs this takes several minutes.
 4. Press **Save to file** and keep that file. It holds everything Raumfeld has, and you can copy from it later with **Open file**, even when Raumfeld is gone.
 5. Tick what you want. Select a playlist to see its songs and which of them Galdrun does not have. For **Last played**, enter how many of the newest you want, or leave the field empty for all.
+   A playlist in it is only copied if Galdrun has that playlist or you copy it now.
 6. Press the **Copy** button.
-7. Look at the playlists in Galdrun and play one or two of them.
+7. Look at the playlists in Galdrun and play one or two of them. What you last played is on the start page.
+
+Raumfeld does not tell when or in which room something was played. In Galdrun it is therefore listed after everything you played there.
 
 You can run the app again at any time. A playlist whose name already exists in Galdrun is left as it is, and nothing is added twice to favourites or last played.
 
@@ -70,7 +73,7 @@ You can run the app again at any time. A playlist whose name already exists in G
 | Raumfeld is not found | Check that it is on and in the same network as the PC. Otherwise enter its address under **Addresses** and press **Search again** |
 | Galdrun is not found | On a server on a PC, run the migration app **on that same PC**: from outside, the server cannot be reached unless you [allow it](/api/#address). For a Raspberry Pi, enter `http://<address of the Pi>:4725` |
 | Many local songs are missing | The scan may still be running, or the folder is not in Galdrun's music library |
-| Last played cannot be copied | The Galdrun server is older than the migration app: update the server |
+| Last played cannot be copied | The Galdrun server is older than the migration app: update the server. Update the Galdrun app on your phone too |
 | Tidal songs are missing | Sign in to Tidal in Galdrun first, then press **Search again** |
 
 ## 5. Install Galdrun on the devices
