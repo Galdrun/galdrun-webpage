@@ -67,19 +67,30 @@
           "name": "Raspberry Pi 1 / Zero / Zero W",
           "desc": "Pi 1 A, B, A+, B+; Zero, Zero W, Zero WH · ARMv6",
           "file": "galdrun-client-{version}-rpi1.zip",
-          "img": "rpi1.jpg"
+          "img": "rpi1.jpg",
+          "info": {
+            "DAC": "USB DAC, I2S HAT or HDMI; headphone jack on Pi 1",
+            "Network": "Pi 1 B, B+: Ethernet. Zero W: Wi-Fi. Others need a USB adapter"
+          }
         },
         {
           "name": "Raspberry Pi 2 / 3 / Zero 2 W",
           "desc": "Pi 2 B; Pi 3 B, B+, A+; Zero 2 W · ARMv7",
           "file": "galdrun-client-{version}-rpi3.zip",
-          "img": "rpi3.jpg"
+          "img": "rpi3.jpg",
+          "info": {
+            "DAC": "USB DAC, I2S HAT or HDMI; headphone jack on Pi 2 and 3",
+            "Network": "Pi 2 B: Ethernet. Pi 3 B, B+: Ethernet, Wi-Fi. Pi 3 A+, Zero 2 W: Wi-Fi"
+          }
         },
         {
           "name": "Raspberry Pi 4",
           "desc": "Pi 4 Model B, all RAM variants · 64-bit",
           "file": "galdrun-client-{version}-rpi4.zip",
-          "img": "rpi4.jpg"
+          "img": "rpi4.jpg",
+          "info": {
+            "DAC": "USB DAC, I2S HAT or HDMI; headphone jack"
+          }
         },
         {
           "name": "Raspberry Pi 5",
@@ -88,7 +99,18 @@
           "img": "rpi5.jpg"
         }
       ],
-      "img": "pi.svg"
+      "img": "pi.svg",
+      "info": {
+        "DAC": "USB DAC, I2S HAT or HDMI",
+        "Formats": "Depends on the DAC, up to 192 kHz",
+        "Plays from a phone (Bluetooth)": "With a USB Bluetooth adapter",
+        "Plays to Bluetooth headphones": "With a USB Bluetooth adapter, as a room of their own",
+        "Hardware drift correction": "No, the server resamples to stay in sync",
+        "Network": "Ethernet, Wi-Fi",
+        "Power saving": "Standby",
+        "Buttons": "Your own on GPIO",
+        "Note": "The built-in Bluetooth is not used. Sound card HATs need a 40-pin header."
+      }
     },
     {
       "title": "PC",
@@ -97,7 +119,11 @@
         {
           "name": "Windows x64",
           "desc": "Windows 10/11",
-          "file": "galdrun-client-{version}-windows-x64.zip"
+          "file": "galdrun-client-{version}-windows-x64.zip",
+          "info": {
+            "DAC": "Any Windows sound card",
+            "Plays to Bluetooth headphones": "Yes, paired in Windows"
+          }
         },
         {
           "name": "Linux x64",
@@ -109,7 +135,14 @@
           "desc": "PC, 32-bit",
           "file": "galdrun-client-{version}-linux-x86.tar.gz"
         }
-      ]
+      ],
+      "info": {
+        "DAC": "Any ALSA sound card",
+        "Formats": "Depends on the sound card, up to 192 kHz",
+        "Plays from a phone (Bluetooth)": "No",
+        "Plays to Bluetooth headphones": "Yes, paired in Linux",
+        "Hardware drift correction": "No, the server resamples to stay in sync"
+      }
     },
     {
       "title": "Linux ARM",
@@ -130,7 +163,14 @@
           "desc": "64-bit ARM",
           "file": "galdrun-client-{version}-linux-armv8.tar.gz"
         }
-      ]
+      ],
+      "info": {
+        "DAC": "Any ALSA sound card",
+        "Formats": "Depends on the sound card, up to 192 kHz",
+        "Plays from a phone (Bluetooth)": "No",
+        "Plays to Bluetooth headphones": "Yes, paired in Linux",
+        "Hardware drift correction": "No, the server resamples to stay in sync"
+      }
     },
     {
       "title": "ESP32",
@@ -139,13 +179,34 @@
         {
           "name": "ESP32 A1S",
           "desc": "Firmware",
-          "file": "galdrun-client-{version}-esp32-a1s.zip"
+          "file": "galdrun-client-{version}-esp32-a1s.zip",
+          "info": {
+            "DAC": "ES8388, or an external I2S DAC",
+            "Formats": "8–96 kHz, 16/24/32 bit; about 96 kHz / 24 bit is the limit over Wi-Fi",
+            "Plays from a phone (Bluetooth)": "No",
+            "Plays to Bluetooth headphones": "No",
+            "Hardware drift correction": "No, the server resamples to stay in sync",
+            "Network": "Wi-Fi 2.4 GHz",
+            "Power saving": "Standby",
+            "Buttons": "5 keys on the board"
+          }
         },
         {
           "name": "ESP32-S31 Function CoreBoard",
           "desc": "Firmware · Bluetooth",
           "file": "galdrun-client-{version}-esp32-s31-coreboard.zip",
-          "img": "esp32-s31-coreboard.jpg"
+          "img": "esp32-s31-coreboard.jpg",
+          "info": {
+            "DAC": "ES8311 (mono), or an external I2S DAC (stereo)",
+            "Formats": "8–96 kHz, 16/24/32 bit; up to 192 kHz with an external DAC",
+            "Plays from a phone (Bluetooth)": "Yes, built in",
+            "Plays to Bluetooth headphones": "Yes, built in",
+            "Hardware drift correction": "No, the server resamples to stay in sync",
+            "Network": "Wi-Fi 2.4 GHz",
+            "Power saving": "Standby",
+            "Buttons": "BOOT button",
+            "Note": "Phone and headphones cannot be used at the same time."
+          }
         }
       ]
     },
@@ -158,20 +219,50 @@
           "desc": "Firmware package · needs an old USB 2.0 stick, 4 GB or less",
           "file": "galdrun-client-{version}-connector1.zip",
           "img": "connector1.webp",
-          "flat": true
+          "flat": true,
+          "info": {
+            "DAC": "CS4270; analog and S/PDIF outputs",
+            "Formats": "32–96 kHz, 16/24 bit",
+            "Plays from a phone (Bluetooth)": "With a USB Bluetooth adapter",
+            "Plays to Bluetooth headphones": "With a USB Bluetooth adapter, as a room of their own",
+            "Hardware drift correction": "Yes, −67 to +70 ppm",
+            "Network": "Ethernet, Wi-Fi 2.4 GHz",
+            "Power saving": "Standby",
+            "Buttons": "Power, Setup, Reset"
+          }
         },
         {
           "name": "Raumfeld Connector 2",
           "desc": "Firmware package",
           "file": "galdrun-client-{version}-connector2.zip",
-          "flat": true
+          "flat": true,
+          "info": {
+            "DAC": "CS4271; analog and S/PDIF outputs",
+            "Formats": "22.05–192 kHz, 16/24 bit",
+            "Plays from a phone (Bluetooth)": "With a USB Bluetooth adapter",
+            "Plays to Bluetooth headphones": "With a USB Bluetooth adapter, as a room of their own",
+            "Hardware drift correction": "Yes, ±500 ppm",
+            "Network": "Ethernet, Wi-Fi",
+            "Power saving": "Standby 2.0 W, deep sleep 0.6 W (playing 2.4 W); wakes over Ethernet",
+            "Buttons": "Power, Setup, Reset"
+          }
         },
         {
           "name": "Teufel Streamer (also Connector 3)",
           "desc": "Firmware package",
           "file": "galdrun-client-{version}-connector3.zip",
           "img": "teufel-streamer.jpg",
-          "flat": true
+          "flat": true,
+          "info": {
+            "DAC": "CS4271; analog (RCA) and optical outputs",
+            "Formats": "22.05–192 kHz, 16/24 bit",
+            "Plays from a phone (Bluetooth)": "Yes, built in",
+            "Plays to Bluetooth headphones": "Yes, built in, as a room of their own",
+            "Hardware drift correction": "Yes, ±500 ppm",
+            "Network": "Ethernet, Wi-Fi",
+            "Power saving": "Standby 2.7 W, deep sleep 1.9 W (playing 3.4 W); wakes over Ethernet or by touch",
+            "Buttons": "9 touch controls, Bluetooth, Setup"
+          }
         }
       ]
     }
