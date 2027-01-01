@@ -45,8 +45,8 @@ Both are off until they have their application IDs and are activated. By hand th
 
 | Request | What it does |
 | --- | --- |
-| `GET /providers/setup` | Each service's ID fields and whether each is set, never the values; `origin` is `config` for IDs from the config file, which cannot be changed here |
-| `PUT /providers/{id}/setup` | Save IDs: `{"values": {"clientId": "…"}}`. A field left out stays, an empty one is removed |
+| `GET /providers/setup` | Each service's ID fields and whether each is set, never the values; `origin` tells which are in use: `api` (saved here), `config` (the config file) or `none`; `inConfig` whether the config file has some |
+| `PUT /providers/{id}/setup` | Save IDs: `{"values": {"clientId": "…"}}`. A field left out stays, an empty one is removed. Saved IDs win over all of that service's IDs in the config file, which are used again once the saved ones are removed |
 | `GET /providers/activation` | Which services can be activated and which are active |
 | `PUT /providers/{id}/activation` | Switch one: `{"active": true}` |
 
