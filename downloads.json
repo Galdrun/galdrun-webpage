@@ -278,7 +278,7 @@
       "items": [
         {
           "name": "Android",
-          "desc": "Controller app · Android 6.0 or newer",
+          "desc": "Controller app · Android 7.0 or newer",
           "file": "galdrun-app-{version}-android.apk"
         }
       ]
