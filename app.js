@@ -17,12 +17,13 @@ function showInfo(name, img, info) {
 }
 
 fetch('downloads.json').then(r => r.json()).then(data => {
-  const url = file => data.baseUrl.replace('{version}', data.version).replace('{file}', file.replaceAll('{version}', data.version));
-
   sections.forEach(section => {
     const groups = data[section.dataset.downloads];
+    // The app has releases of its own (appRelease); the rest share one version.
+    const { version, baseUrl } = data[section.dataset.downloads + 'Release'] ?? data;
+    const url = file => baseUrl.replace('{version}', version).replace('{file}', file.replaceAll('{version}', version));
     const gridEl = section.querySelector('.grid');
-    section.querySelector('.version').textContent = data.version;
+    section.querySelector('.version').textContent = version;
 
     gridEl.replaceChildren(...groups.flatMap(g => g.items.map(i => {
       const a = document.createElement('a');
