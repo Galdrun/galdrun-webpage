@@ -38,7 +38,22 @@ Start without `node` or with a node from `root`. Every entry in `nodes` leads fu
 
 A node with `"playable": true` can be [queued as a whole](/api/zones.md#add-music): `{"node": {"provider": "<providerId>", "id": "<nodeId>"}}`.
 
+### Activating Tidal and Qobuz
+
+Both are off until they have their application IDs and are activated. By hand that is done on the page
+`/activation.html` of the web interface (`http://<server>:4723/activation.html`).
+
+| Request | What it does |
+| --- | --- |
+| `GET /providers/setup` | Each service's ID fields and whether each is set, never the values; `origin` is `config` for IDs from the config file, which cannot be changed here |
+| `PUT /providers/{id}/setup` | Save IDs: `{"values": {"clientId": "…"}}`. A field left out stays, an empty one is removed |
+| `GET /providers/activation` | Which services can be activated and which are active |
+| `PUT /providers/{id}/activation` | Switch one: `{"active": true}` |
+
 ### Signing in to Tidal and Qobuz
+
+The service must be active.
+
 
 | Request | What it does |
 | --- | --- |

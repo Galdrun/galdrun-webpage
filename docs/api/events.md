@@ -63,6 +63,7 @@ data: {"zone":"living","volume":0.3,"muted":false}
 | `like.changed`, `favorite.changed` | Added, or removed (`"removed": true` with the `id`) |
 | `artwork.changed` | A missing picture was found |
 | `library.folderChanged` | A library folder changed |
+| `provider.activationChanged` | A music service was activated or switched off |
 | `indexer.progress` | Progress of a scan |
 
 ## AI
