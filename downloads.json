@@ -1,6 +1,10 @@
 {
   "version": "v0.2.0",
   "baseUrl": "https://github.com/Galdrun/galdrun-audio/releases/download/{version}/{file}",
+  "serverRelease": {
+    "version": "v0.2.1",
+    "baseUrl": "https://github.com/Galdrun/galdrun-audio/releases/download/{version}/{file}"
+  },
   "appRelease": {
     "version": "v0.2.5",
     "baseUrl": "https://github.com/Galdrun/galdrun-audio/releases/download/app-{version}/{file}"

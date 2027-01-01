@@ -19,7 +19,7 @@ function showInfo(name, img, info) {
 fetch('downloads.json').then(r => r.json()).then(data => {
   sections.forEach(section => {
     const groups = data[section.dataset.downloads];
-    // The app has releases of its own (appRelease); the rest share one version.
+    // The server and the app have releases of their own (serverRelease, appRelease); the rest share one version.
     const { version, baseUrl } = data[section.dataset.downloads + 'Release'] ?? data;
     const url = file => baseUrl.replace('{version}', version).replace('{file}', file.replaceAll('{version}', version));
     const gridEl = section.querySelector('.grid');
