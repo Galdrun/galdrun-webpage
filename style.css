@@ -54,4 +54,11 @@ h2 { margin-top:2rem; } h2 span { color:var(--muted); font-weight:400; font-size
 .info dt, .info dd { margin:0; padding:0.5rem 0; border-top:1px solid var(--soft); }
 .info dt { padding-right:1rem; color:var(--muted); }
 
+.roadmap { max-width:48rem; }
+.roadmap ul { margin:0; padding:0; list-style:none; }
+.roadmap li { display:flex; flex-wrap:wrap; align-items:baseline; gap:0.25rem 0.625rem; margin-bottom:0.5rem; padding:0.75rem 1rem; border-radius:0.5rem; background:var(--card); color:var(--muted); }
+.roadmap li b { color:var(--fg); }
+.roadmap li i { padding:0 0.625rem; border-radius:1rem; background:var(--soft); color:var(--accent); font-size:.8rem; font-style:normal; font-weight:600; }
+.roadmap li span { margin-left:auto; white-space:nowrap; }
+
 footer { text-align:center; color:var(--muted); font-size:.85rem; padding:2.5rem 1rem; }
