@@ -1,4 +1,5 @@
 - [Overview](/)
+- [Installation](/installation.md)
 - **Migration**
   - [From Raumfeld](/migration/raumfeld.md)
 - **API**
