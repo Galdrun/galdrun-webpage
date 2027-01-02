@@ -13,7 +13,7 @@ http://<server>:4725/api/v1
 All paths in this documentation are relative to that address, so `GET /zones` means `GET http://<server>:4725/api/v1/zones`.
 
 - **Raspberry Pi server image:** the API is reachable from your network.
-- **Server on a PC or your own Linux:** the API listens on `127.0.0.1` only. To open it to your network, set `bind` in `server.json` and restart the server:
+- **Server bundle on a PC or your own Linux:** reachable from your network if it was first installed with v0.2.4 or later. Older installations, and a server with a configuration of your own, listen on `127.0.0.1` only. To open them to your network, or to set a token, edit `server.json` and restart the server:
 
 ```json
 "api": { "bind": "0.0.0.0", "port": 4725, "token": "choose-a-long-secret" }

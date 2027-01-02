@@ -37,7 +37,7 @@ Unlike Raumfeld, Galdrun has a server of its own that is always on. It can be a 
 
 1. Download the server for your device from the [homepage](../#server ':ignore').
 2. Start it. **Raspberry Pi:** write the image to an SD card with Raspberry Pi Imager (*Use custom*), plug in the network cable and switch it on. **PC:** unpack the download and run `start.cmd` (Windows) or `./start.sh` (Linux).
-3. Open the web interface: `http://127.0.0.1:4723/` on that PC, or `http://<address of the Pi>:4723/` from any device in your network.
+3. Open the web interface: `http://127.0.0.1:4723/` on that PC, or `http://<address of the server>:4723/` from any device in your network.
 
 !> Use Galdrun only in a home network you trust. The web interface has no login.
 
@@ -71,7 +71,7 @@ You can run the app again at any time. A playlist whose name already exists in G
 | Problem | What to do |
 | --- | --- |
 | Raumfeld is not found | Check that it is on and in the same network as the PC. Otherwise enter its address under **Addresses** and press **Search again** |
-| Galdrun is not found | On a server on a PC, run the migration app **on that same PC**: from outside, the server cannot be reached unless you [allow it](/api/#address). For a Raspberry Pi, enter `http://<address of the Pi>:4725` |
+| Galdrun is not found | For a server on a PC, run the migration app **on that same PC**. From another PC, enter `http://<address of the server PC>:4725`; a server first installed before v0.2.4 must [allow it](/api/#address) first. For a Raspberry Pi, enter `http://<address of the Pi>:4725` |
 | Many local songs are missing | The scan may still be running, or the folder is not in Galdrun's music library |
 | Last played cannot be copied | The Galdrun server is older than the migration app: update the server. Update the Galdrun app on your phone too |
 | Tidal songs are missing | Sign in to Tidal in Galdrun first, then press **Search again** |

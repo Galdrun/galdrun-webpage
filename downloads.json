@@ -2,7 +2,7 @@
   "version": "v0.2.0",
   "baseUrl": "https://github.com/Galdrun/galdrun-audio/releases/download/{version}/{file}",
   "serverRelease": {
-    "version": "v0.2.2",
+    "version": "v0.2.4",
     "baseUrl": "https://github.com/Galdrun/galdrun-audio/releases/download/{version}/{file}"
   },
   "appRelease": {

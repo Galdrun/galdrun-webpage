@@ -44,7 +44,7 @@ The Pi can also be a room: select its audio output at `http://<address of the Pi
 
 1. Download the [server](../#server ':ignore') for Windows and unpack it to a folder of its own, for example `C:\Galdrun`.
 2. Run `start.cmd`. If the Windows firewall asks, allow access in private networks.
-3. Open `http://127.0.0.1:4723/` on that PC.
+3. Open `http://127.0.0.1:4723/` on that PC, or `http://<address of the PC>:4723/` from any device in your network.
 
 The server runs as long as the window is open. Ctrl+C stops it.
 
@@ -52,7 +52,7 @@ The server runs as long as the window is open. Ctrl+C stops it.
 
 1. Download the [server](../#server ':ignore') for your system and unpack it.
 2. Run `./start.sh` in the unpacked folder.
-3. Open `http://127.0.0.1:4723/` on that device.
+3. Open `http://127.0.0.1:4723/` on that device, or `http://<its address>:4723/` from any device in your network.
 
 The server runs as long as the terminal is open. Ctrl+C stops it.
 
@@ -62,7 +62,9 @@ To start the server by itself with Windows or Linux, set it up as a service. The
 
 ### Reach a PC server from other devices
 
-On the Raspberry Pi image, the web interface is open to your network. On a PC it can only be opened **on that PC** at first. To use it from other devices, or to use the mobile app:
+A new installation of v0.2.4 or later is open to your network: the web interface and the mobile app work from every device. If they do not, check the [firewall](#firewall).
+
+A server that was first installed with an **older version** can only be opened on that PC, also after an update, because your settings are kept. The same is true if you run it as a service with a configuration of your own. To open it:
 
 1. Stop the server and open `config/server.json` in its folder.
 2. Add `bind` to `gui` (web interface) and add `api` (mobile app). Keep the other lines:
@@ -81,7 +83,7 @@ On the Raspberry Pi image, the web interface is open to your network. On a PC it
 
 3. Start the server again and open `http://<address of the PC>:4723/` on the other device.
 
-Anyone in your network can then control Galdrun. The API can be protected with a [token](/api/#token).
+Anyone in your network can control Galdrun. To allow it only on the PC itself, set both `bind` values to `127.0.0.1`. The API can be protected with a [token](/api/#token).
 
 ### Firewall
 
@@ -190,7 +192,7 @@ The app is for Android 7.0 or newer. It is still in testing.
 1. Download the [app](../#app ':ignore') on your phone and open the file. Android asks whether you want to allow the installation.
 2. The app finds the server by itself. Otherwise, enter the server's address.
 
-If the server runs on a PC, first [open it to your network](#reach-a-pc-server-from-other-devices).
+If the server runs on a PC and the app does not find it, see [Reach a PC server from other devices](#reach-a-pc-server-from-other-devices).
 
 ## Updates
 
@@ -200,7 +202,7 @@ The web interface shows when there is a newer version of the server. For the roo
 
 | Problem | What to do |
 | --- | --- |
-| The web interface does not open | On a PC, open it on that same PC or [open it to your network](#reach-a-pc-server-from-other-devices). On a Pi, check the address and wait a minute after switching it on |
+| The web interface does not open | On a PC, try it on that same PC first, then see [Reach a PC server from other devices](#reach-a-pc-server-from-other-devices). On a Pi, check the address and wait a minute after switching it on |
 | A room does not appear under **Clients** | Check that it is in the same network as the server, not in a guest Wi-Fi, and check the [firewall](#firewall) |
 | The room is there but silent | Select the output in the device's settings (`http://<address>:4720/`), and check volume and mute |
 | The app does not find the server | The phone must be in the same network. For a server on a PC, see [above](#reach-a-pc-server-from-other-devices) |
