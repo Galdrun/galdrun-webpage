@@ -173,7 +173,7 @@ Then stop the client in the terminal and run `sudo systemctl enable --now galdru
 3. Run the command from the `README.md` in the unpacked folder, in that folder. Replace `COM5` with the port of your board.
 4. The board opens a Wi-Fi network without a password, `Galdrun-ESP32…`. Join it, open `http://192.168.4.1/` if the page does not open by itself, choose your home Wi-Fi (2.4 GHz) and press **Save and restart**.
 
-### Raumfeld Connector and Teufel Streamer
+### Raumfeld Connector, Speaker M and Teufel Streamer
 
 Galdrun is installed from a USB stick and **replaces** the original software. Follow [From Raumfeld to Galdrun](/migration/raumfeld.md#_5-install-galdrun-on-the-devices), and copy your playlists first.
 

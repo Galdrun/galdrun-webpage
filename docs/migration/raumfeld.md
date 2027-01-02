@@ -21,6 +21,7 @@ Raumfeld keeps working through step 4, so you can try Galdrun first and decide t
 | --- | --- |
 | Connector 1, Connector 2 | Becomes a Galdrun room |
 | Connector 3 / Teufel Streamer | Becomes a Galdrun room |
+| Speaker M, 1st generation (with an external antenna) | Becomes a Galdrun room |
 | Other Raumfeld speakers and soundbars | Galdrun cannot be installed on them. See [Speakers without Galdrun](#speakers-without-galdrun) |
 | Music on a NAS or PC | Stays where it is; Galdrun reads the same folders |
 | Playlists | Copied by the migration app |
@@ -53,7 +54,7 @@ In the web interface, open **Music library** and add the folder that Raumfeld us
 
 The migration app copies your playlists, your favourites and what you last played. It runs on a Windows or Linux PC in the same network. Nothing has to be installed, and Raumfeld is only read, never changed.
 
-1. Download `galdrun-migration` for your PC from the [releases page](https://github.com/Galdrun/galdrun-audio/releases) and unpack it. If the newest release does not have it yet, wait for the next one before you replace any device.
+1. Download `galdrun-migration` for your PC from [release v0.2.0](https://github.com/Galdrun/galdrun-audio/releases/tag/v0.2.0) (under *Assets*) and unpack it. Newer releases do not contain it, because it has not changed.
 2. Start `galdrun-migration.exe`. On Linux: `chmod +x galdrun-migration`, then `./galdrun-migration`.
 3. The app looks for both systems and searches everything in Galdrun. With many playlists and Tidal songs this takes several minutes.
 4. Press **Save to file** and keep that file. It holds everything Raumfeld has, and you can copy from it later with **Open file**, even when Raumfeld is gone.
@@ -94,16 +95,20 @@ You need a USB stick formatted as **FAT32** and the client for your device from 
 | Connector 1 | `connect.img` | Old USB 2.0 stick, **4 GB or less** | [Connector 1](https://github.com/Galdrun/galdrun-audio/blob/main/releases/client/raumfeld/connector1/README.md) |
 | Connector 2 | `connect2.img` | Most sticks up to 32 GB | [Connector 2](https://github.com/Galdrun/galdrun-audio/blob/main/releases/client/raumfeld/connector2/README.md) |
 | Connector 3 / Teufel Streamer | `connect3.img` | Most sticks up to 32 GB | [Connector 3](https://github.com/Galdrun/galdrun-audio/blob/main/releases/client/raumfeld/connector3/README.md) |
+| Speaker M, 1st generation | `speaker.img` | Old USB 2.0 stick, **4 GB or less** | [Speaker M](https://github.com/Galdrun/galdrun-audio/blob/main/releases/client/raumfeld/speaker-m/README.md) |
 
 1. Copy the file directly onto the stick, not into a folder, and do not rename it.
-2. Pull out the power plug of the device and plug in the stick.
-3. Hold the button and plug the power back in:
+2. Pull out the power plug of the device (**Speaker M:** turn off the main switch on the back) and plug in the stick.
+3. Hold the button and turn the power back on:
    - **Connector 1:** hold **Reset and the standby button**. Keep holding Reset for about 10 seconds.
    - **Connector 2 and 3:** hold **Reset** for about 10 seconds.
+   - **Speaker M:** hold **Reset** with a paper clip, turn on the main switch on the back, then press the **power button on the front**. The main switch alone is not enough. Keep holding Reset for about 10 seconds.
 4. Wait a few minutes. The device restarts into Galdrun by itself.
 5. Remove the stick after the restart.
 
-If it does not work, the full guide of your device explains the lights and what to try. The Connector 1 in particular does not accept every stick.
+If it does not work, the full guide of your device explains the lights and what to try. The Connector 1 and the Speaker M in particular do not accept every stick.
+
+After a power cut, the Connector 1 and the Speaker M stay off until you press their power button.
 
 ## 6. Connect the rooms
 
@@ -111,7 +116,7 @@ If it does not work, the full guide of your device explains the lights and what 
 
 **With Wi-Fi**, unplug the network cable. The device opens a Wi-Fi network of its own:
 
-1. Join `Galdrun-Connector1-…`, `Galdrun-Connector2-…` or `Galdrun-Connector3-…` with your phone. The password is `galdrun-setup`.
+1. Join `Galdrun-Connector1-…`, `Galdrun-Connector2-…`, `Galdrun-Connector3-…` or `Galdrun-SpeakerM-…` with your phone. The password is `galdrun-setup`.
 2. Open `http://192.168.77.1:4720/` if the page does not open by itself. If it cannot be reached, switch off mobile data for a moment.
 3. Choose your home Wi-Fi, enter its password and save.
 
@@ -133,7 +138,7 @@ Another way is to connect active speakers that have an audio input to a Galdrun 
 Teufel's official reinstallation brings the original software back. It works like the Galdrun installation, with Teufel's file on the USB stick instead:
 
 - [Teufel: reinstalling the firmware](https://support.teufel.de/hc/en-us/articles/360001499849-Teufel-Raumfeld-devices-reinstalling-the-firmware) ([Deutsch](https://support.teufel.de/hc/de/articles/360001499849-Teufel-Raumfeld-Ger%C3%A4te-Neuinstallation-der-Firmware))
-- For the Connector 1, see [its guide](https://github.com/Galdrun/galdrun-audio/blob/main/releases/client/raumfeld/connector1/README.md#going-back-to-the-raumfeld-software)
+- For the Connector 1, see [its guide](https://github.com/Galdrun/galdrun-audio/blob/main/releases/client/raumfeld/connector1/README.md#going-back-to-the-raumfeld-software); for the Speaker M, see [its guide](https://github.com/Galdrun/galdrun-audio/blob/main/releases/client/raumfeld/speaker-m/README.md#going-back-to-the-raumfeld-software)
 
 The Galdrun settings on the device are removed. The Raumfeld system has to be set up again if you converted the device that ran it.
 

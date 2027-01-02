@@ -1,5 +1,5 @@
 {
-  "version": "v0.2.0",
+  "version": "v0.2.5",
   "baseUrl": "https://github.com/Galdrun/galdrun-audio/releases/download/{version}/{file}",
   "serverRelease": {
     "version": "v0.2.4",
@@ -270,6 +270,25 @@
             "Network": "Ethernet, Wi-Fi",
             "Power saving": "Standby 2.7 W, deep sleep 1.9 W (playing 3.4 W); wakes over Ethernet or by touch",
             "Buttons": "9 touch controls, Bluetooth, Setup"
+          }
+        },
+        {
+          "name": "Raumfeld Speaker M (Gen 1)",
+          "desc": "Firmware package · the speaker with the external antenna · needs an old USB 2.0 stick, 4 GB or less",
+          "file": "galdrun-client-{version}-speaker-m.zip",
+          "img": "speakerM1.webp",
+          "flat": true,
+          "info": {
+            "DAC": "CS4270, built in; plays through the speaker's own amplifier",
+            "Formats": "32–96 kHz, 16/24 bit",
+            "Sound correction": "Teufel's correction for the speaker's drivers, optional; off by default (bit-perfect)",
+            "Plays from a phone (Bluetooth)": "With a USB Bluetooth adapter",
+            "Plays to Bluetooth headphones": "With a USB Bluetooth adapter, as a room of their own",
+            "Hardware drift correction": "Yes, −67 to +70 ppm",
+            "Network": "Ethernet, Wi-Fi 2.4 GHz",
+            "Power saving": "Standby",
+            "Buttons": "Volume knob, Power, Setup, Reset",
+            "Note": "One file for the speakers with Adam Audio and with Teufel drivers; the Teufel version has not been tested yet."
           }
         }
       ]
