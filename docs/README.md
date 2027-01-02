@@ -6,6 +6,8 @@ Galdrun is a synchronized multiroom audio system. A **server** knows your music 
 
 [Installation](/installation.md) shows how to set up the whole system: the server, a client in each room and the mobile app.
 
+[Device settings](/device-settings.md) explains the settings page of the clients: network, sound output, remote login (SSH) and the settings of the DAC.
+
 ## Coming from Raumfeld?
 
 [From Raumfeld to Galdrun](/migration/raumfeld.md) shows step by step how to move your music, playlists and devices.

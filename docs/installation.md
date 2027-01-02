@@ -127,7 +127,7 @@ The Pi 1 A, A+ and the first Zero have no network of their own and need a USB ne
 2. Run `galdrun-client.exe`. If the Windows firewall asks, allow access in private networks.
 3. Choose the sound card at `http://localhost:4720/` if it should not be the Windows default.
 
-While Galdrun plays, other programs cannot use that sound card. You can change this on the settings page.
+While Galdrun plays, other programs cannot use that sound card. To share it, start the client with `galdrun-client.exe --audio-mode shared`; playback is then no longer bit-perfect.
 
 !> The Windows volume has no effect in this mode. Turn your amplifier down before you play for the first time.
 
@@ -184,6 +184,8 @@ Galdrun is installed from a USB stick and **replaces** the original software. Fo
 3. Open its settings and give the room a name.
 4. Open **Zones**. Every room has a zone of its own at first. To play the same music in several rooms, add them to one zone.
 5. Pick some music and play it.
+
+Each device also has a settings page of its own, for example for its network, SSH and the DAC: see [Device settings](/device-settings.md).
 
 ## 5. Install the mobile app
 

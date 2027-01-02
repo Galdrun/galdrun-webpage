@@ -1,5 +1,6 @@
 - [Overview](/)
 - [Installation](/installation.md)
+- [Device settings](/device-settings.md)
 - **Migration**
   - [From Raumfeld](/migration/raumfeld.md)
 - **API**
